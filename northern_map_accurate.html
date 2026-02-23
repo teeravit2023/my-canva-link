@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ba5eb7f3cc92bf1c4f5414de9d4594f6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ba5eb7f3cc92bf1c4f5414de9d4594f6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ba5eb7f3cc92bf1c4f5414de9d4594f6 = L.map(
+                "map_ba5eb7f3cc92bf1c4f5414de9d4594f6",
+                {
+                    center: [18.5, 99.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_97a0c95bd6800f215741d630994cb80b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_97a0c95bd6800f215741d630994cb80b.addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+            var circle_marker_f8c8c9d038131f7bc1876253cdfb43c2 = L.circleMarker(
+                [18.7883, 98.9853],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_173a5f9901ec6c1da2412d21555c3582 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_71e6bea6c72bfb03135a3bf9e5d0512b = $(`<div id="html_71e6bea6c72bfb03135a3bf9e5d0512b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เมืองเชียงใหม่</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 35.41</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 27.57</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -7.84                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_173a5f9901ec6c1da2412d21555c3582.setContent(html_71e6bea6c72bfb03135a3bf9e5d0512b);
+            
+        
+
+        circle_marker_f8c8c9d038131f7bc1876253cdfb43c2.bindPopup(popup_173a5f9901ec6c1da2412d21555c3582)
+        ;
+
+        
+    
+    
+            circle_marker_f8c8c9d038131f7bc1876253cdfb43c2.bindTooltip(
+                `<div>
+                     เมืองเชียงใหม่: 27.57
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ecfc34d77442ef709aa0555ca96227f0 = L.circleMarker(
+                [18.5, 98.6833],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_148fbd355af6d7b4a0c9904286b39e7b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6dd47ac1bb236e966cb7ce86d5c6b3f3 = $(`<div id="html_6dd47ac1bb236e966cb7ce86d5c6b3f3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">จอมทอง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 28.46</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 23.77</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -4.69                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_148fbd355af6d7b4a0c9904286b39e7b.setContent(html_6dd47ac1bb236e966cb7ce86d5c6b3f3);
+            
+        
+
+        circle_marker_ecfc34d77442ef709aa0555ca96227f0.bindPopup(popup_148fbd355af6d7b4a0c9904286b39e7b)
+        ;
+
+        
+    
+    
+            circle_marker_ecfc34d77442ef709aa0555ca96227f0.bindTooltip(
+                `<div>
+                     จอมทอง: 23.77
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e0fa8a7dc34841524c93d6766878b2a = L.circleMarker(
+                [18.8667, 98.3167],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_a6c6b23eeb9b26d69adb80b9b882826c = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e944f94526408b099d33d07cdbaca4a4 = $(`<div id="html_e944f94526408b099d33d07cdbaca4a4" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่แจ่ม</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 15.05</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 9.53</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -5.52                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_a6c6b23eeb9b26d69adb80b9b882826c.setContent(html_e944f94526408b099d33d07cdbaca4a4);
+            
+        
+
+        circle_marker_2e0fa8a7dc34841524c93d6766878b2a.bindPopup(popup_a6c6b23eeb9b26d69adb80b9b882826c)
+        ;
+
+        
+    
+    
+            circle_marker_2e0fa8a7dc34841524c93d6766878b2a.bindTooltip(
+                `<div>
+                     แม่แจ่ม: 9.53
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5d5bdcfa0889bd9721f05f4936e34aef = L.circleMarker(
+                [19.4333, 98.8833],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_4f74bfb57b691f6df980a93cb00f4d05 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_45953da11d330625a09918c13371e4db = $(`<div id="html_45953da11d330625a09918c13371e4db" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เชียงดาว</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 34.18</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 8.89</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -25.30                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_4f74bfb57b691f6df980a93cb00f4d05.setContent(html_45953da11d330625a09918c13371e4db);
+            
+        
+
+        circle_marker_5d5bdcfa0889bd9721f05f4936e34aef.bindPopup(popup_4f74bfb57b691f6df980a93cb00f4d05)
+        ;
+
+        
+    
+    
+            circle_marker_5d5bdcfa0889bd9721f05f4936e34aef.bindTooltip(
+                `<div>
+                     เชียงดาว: 8.89
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00cd7ba73b4bbdab4cf5f571cdae9286 = L.circleMarker(
+                [18.9667, 99.2333],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_756d1112af5a0d4c81555b88e3b25fc2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e7f400d0e53a12548a593530040cefa2 = $(`<div id="html_e7f400d0e53a12548a593530040cefa2" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ดอยสะเก็ด</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 22.11</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 10.42</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -11.69                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_756d1112af5a0d4c81555b88e3b25fc2.setContent(html_e7f400d0e53a12548a593530040cefa2);
+            
+        
+
+        circle_marker_00cd7ba73b4bbdab4cf5f571cdae9286.bindPopup(popup_756d1112af5a0d4c81555b88e3b25fc2)
+        ;
+
+        
+    
+    
+            circle_marker_00cd7ba73b4bbdab4cf5f571cdae9286.bindTooltip(
+                `<div>
+                     ดอยสะเก็ด: 10.42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_221f02e95233860c6cbb1fa1965020a5 = L.circleMarker(
+                [19.1833, 98.8833],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_21f66e33a0daa5088d68aa2ce6ffdcb3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_da0903e51aa5a5f7eea81bf47c79d119 = $(`<div id="html_da0903e51aa5a5f7eea81bf47c79d119" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่แตง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 28.87</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 13.99</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -14.88                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_21f66e33a0daa5088d68aa2ce6ffdcb3.setContent(html_da0903e51aa5a5f7eea81bf47c79d119);
+            
+        
+
+        circle_marker_221f02e95233860c6cbb1fa1965020a5.bindPopup(popup_21f66e33a0daa5088d68aa2ce6ffdcb3)
+        ;
+
+        
+    
+    
+            circle_marker_221f02e95233860c6cbb1fa1965020a5.bindTooltip(
+                `<div>
+                     แม่แตง: 13.99
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00db21dd3b24d7c27bf6f0624700702a = L.circleMarker(
+                [18.8833, 98.9],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_1de096000fdac2ad2f602c4163330ff5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c57e467536b9a4b3a7f25c63af9ffd4c = $(`<div id="html_c57e467536b9a4b3a7f25c63af9ffd4c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่ริม</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 60.16</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 14.90</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -45.26                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_1de096000fdac2ad2f602c4163330ff5.setContent(html_c57e467536b9a4b3a7f25c63af9ffd4c);
+            
+        
+
+        circle_marker_00db21dd3b24d7c27bf6f0624700702a.bindPopup(popup_1de096000fdac2ad2f602c4163330ff5)
+        ;
+
+        
+    
+    
+            circle_marker_00db21dd3b24d7c27bf6f0624700702a.bindTooltip(
+                `<div>
+                     แม่ริม: 14.90
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_231fd6519727e2d6a3a0b3f4c56f08ea = L.circleMarker(
+                [18.9833, 98.5833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_d635b8e1d7f7dd21a775d838031c83c8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_67f6985995a413f4742315787ad0880e = $(`<div id="html_67f6985995a413f4742315787ad0880e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สะเมิง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 45.05</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 25.30</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -19.75                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_d635b8e1d7f7dd21a775d838031c83c8.setContent(html_67f6985995a413f4742315787ad0880e);
+            
+        
+
+        circle_marker_231fd6519727e2d6a3a0b3f4c56f08ea.bindPopup(popup_d635b8e1d7f7dd21a775d838031c83c8)
+        ;
+
+        
+    
+    
+            circle_marker_231fd6519727e2d6a3a0b3f4c56f08ea.bindTooltip(
+                `<div>
+                     สะเมิง: 25.30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dee4c2bb9261e7bce361c1f78616ed57 = L.circleMarker(
+                [19.7833, 99.2],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_34aad59944fd1f6f3594eba6707563da = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0d9b1421ec45c1d66e59654b2cfd122e = $(`<div id="html_0d9b1421ec45c1d66e59654b2cfd122e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ฝาง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 36.54</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 19.11</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -17.43                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_34aad59944fd1f6f3594eba6707563da.setContent(html_0d9b1421ec45c1d66e59654b2cfd122e);
+            
+        
+
+        circle_marker_dee4c2bb9261e7bce361c1f78616ed57.bindPopup(popup_34aad59944fd1f6f3594eba6707563da)
+        ;
+
+        
+    
+    
+            circle_marker_dee4c2bb9261e7bce361c1f78616ed57.bindTooltip(
+                `<div>
+                     ฝาง: 19.11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b227b85f6a5999569d3191f5d27ff737 = L.circleMarker(
+                [20.0333, 99.3333],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_144c5ca539c0bd83d09c74307b1af16b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_97157c8e1a7fe1091655710407e81e89 = $(`<div id="html_97157c8e1a7fe1091655710407e81e89" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่อาย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 27.02</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 26.67</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -0.35                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_144c5ca539c0bd83d09c74307b1af16b.setContent(html_97157c8e1a7fe1091655710407e81e89);
+            
+        
+
+        circle_marker_b227b85f6a5999569d3191f5d27ff737.bindPopup(popup_144c5ca539c0bd83d09c74307b1af16b)
+        ;
+
+        
+    
+    
+            circle_marker_b227b85f6a5999569d3191f5d27ff737.bindTooltip(
+                `<div>
+                     แม่อาย: 26.67
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c59d78434f41c5dca38e0fadf09fe4af = L.circleMarker(
+                [19.25, 99.2333],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_ecb3b88303e169366154ccd531094993 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_035e7828203937e1caebecd0448631b7 = $(`<div id="html_035e7828203937e1caebecd0448631b7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">พร้าว</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 33.02</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 19.64</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -13.39                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_ecb3b88303e169366154ccd531094993.setContent(html_035e7828203937e1caebecd0448631b7);
+            
+        
+
+        circle_marker_c59d78434f41c5dca38e0fadf09fe4af.bindPopup(popup_ecb3b88303e169366154ccd531094993)
+        ;
+
+        
+    
+    
+            circle_marker_c59d78434f41c5dca38e0fadf09fe4af.bindTooltip(
+                `<div>
+                     พร้าว: 19.64
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e08f7cb6b24bc1dbb946eb5ae6187f0 = L.circleMarker(
+                [18.6, 98.8833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_87d7f4fcb0d3229ee39c415e9d8323d8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8dd7fe17a25474e132fce19491f4be66 = $(`<div id="html_8dd7fe17a25474e132fce19491f4be66" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สันป่าตอง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 34.48</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 35.77</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +1.30                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_87d7f4fcb0d3229ee39c415e9d8323d8.setContent(html_8dd7fe17a25474e132fce19491f4be66);
+            
+        
+
+        circle_marker_5e08f7cb6b24bc1dbb946eb5ae6187f0.bindPopup(popup_87d7f4fcb0d3229ee39c415e9d8323d8)
+        ;
+
+        
+    
+    
+            circle_marker_5e08f7cb6b24bc1dbb946eb5ae6187f0.bindTooltip(
+                `<div>
+                     สันป่าตอง: 35.77
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_77ec48fa697c16223a96496a1ed238c3 = L.circleMarker(
+                [18.7667, 99.15],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_6619d3233e858d94a0a370bb18d03162 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f6671d531585d7f99957a61b68afb006 = $(`<div id="html_f6671d531585d7f99957a61b68afb006" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สันกำแพง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 16.17</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 16.71</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +0.54                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_6619d3233e858d94a0a370bb18d03162.setContent(html_f6671d531585d7f99957a61b68afb006);
+            
+        
+
+        circle_marker_77ec48fa697c16223a96496a1ed238c3.bindPopup(popup_6619d3233e858d94a0a370bb18d03162)
+        ;
+
+        
+    
+    
+            circle_marker_77ec48fa697c16223a96496a1ed238c3.bindTooltip(
+                `<div>
+                     สันกำแพง: 16.71
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a21742d54a761310ae3a122695603c1c = L.circleMarker(
+                [18.9, 99.0667],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_abdb5b606e152f3eb036a251b7c5c116 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3b59afb8a332b32818f03b253f6ec9fa = $(`<div id="html_3b59afb8a332b32818f03b253f6ec9fa" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สันทราย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 21.97</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 8.87</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -13.10                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_abdb5b606e152f3eb036a251b7c5c116.setContent(html_3b59afb8a332b32818f03b253f6ec9fa);
+            
+        
+
+        circle_marker_a21742d54a761310ae3a122695603c1c.bindPopup(popup_abdb5b606e152f3eb036a251b7c5c116)
+        ;
+
+        
+    
+    
+            circle_marker_a21742d54a761310ae3a122695603c1c.bindTooltip(
+                `<div>
+                     สันทราย: 8.87
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab4635958bb9da49027591cb8590d7ca = L.circleMarker(
+                [18.7333, 98.9],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_5dac69c0806f4f52f887743e658b3525 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ec14ca2773d5d18bd2ee4955eb8a6f44 = $(`<div id="html_ec14ca2773d5d18bd2ee4955eb8a6f44" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">หางดง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 22.19</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 13.64</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -8.55                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_5dac69c0806f4f52f887743e658b3525.setContent(html_ec14ca2773d5d18bd2ee4955eb8a6f44);
+            
+        
+
+        circle_marker_ab4635958bb9da49027591cb8590d7ca.bindPopup(popup_5dac69c0806f4f52f887743e658b3525)
+        ;
+
+        
+    
+    
+            circle_marker_ab4635958bb9da49027591cb8590d7ca.bindTooltip(
+                `<div>
+                     หางดง: 13.64
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4cf003c162e86744d71409ee95e09f71 = L.circleMarker(
+                [18.1333, 98.4833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_3d83e39482c35ab84a71dc6c299ebc9a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c2caf3592d397a4e06fff87728c49de8 = $(`<div id="html_c2caf3592d397a4e06fff87728c49de8" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ฮอด</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 50.66</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 35.67</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -14.99                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_3d83e39482c35ab84a71dc6c299ebc9a.setContent(html_c2caf3592d397a4e06fff87728c49de8);
+            
+        
+
+        circle_marker_4cf003c162e86744d71409ee95e09f71.bindPopup(popup_3d83e39482c35ab84a71dc6c299ebc9a)
+        ;
+
+        
+    
+    
+            circle_marker_4cf003c162e86744d71409ee95e09f71.bindTooltip(
+                `<div>
+                     ฮอด: 35.67
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6c8a0292ca412432ac16c1b3a6dd2f6 = L.circleMarker(
+                [17.8833, 98.65],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_7dec01581022f5cfbf9636341401fdfd = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_109c1271385d8c506e77ef0f99789a47 = $(`<div id="html_109c1271385d8c506e77ef0f99789a47" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ดอยเต่า</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 44.91</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 31.09</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -13.83                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_7dec01581022f5cfbf9636341401fdfd.setContent(html_109c1271385d8c506e77ef0f99789a47);
+            
+        
+
+        circle_marker_c6c8a0292ca412432ac16c1b3a6dd2f6.bindPopup(popup_7dec01581022f5cfbf9636341401fdfd)
+        ;
+
+        
+    
+    
+            circle_marker_c6c8a0292ca412432ac16c1b3a6dd2f6.bindTooltip(
+                `<div>
+                     ดอยเต่า: 31.09
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8c56f9ce108e64d47d22c66faa40c52 = L.circleMarker(
+                [17.5833, 98.35],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_18c90cf635e1f808420a949d49751f91 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_edee74bb224bdaaf0222902403d83bcb = $(`<div id="html_edee74bb224bdaaf0222902403d83bcb" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">อมก๋อย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 39.98</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 27.95</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -12.04                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_18c90cf635e1f808420a949d49751f91.setContent(html_edee74bb224bdaaf0222902403d83bcb);
+            
+        
+
+        circle_marker_b8c56f9ce108e64d47d22c66faa40c52.bindPopup(popup_18c90cf635e1f808420a949d49751f91)
+        ;
+
+        
+    
+    
+            circle_marker_b8c56f9ce108e64d47d22c66faa40c52.bindTooltip(
+                `<div>
+                     อมก๋อย: 27.95
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_80b7c9f64e9973c339b615159a1084e6 = L.circleMarker(
+                [18.6833, 99.0333],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_bcf709bf9a2bcaccf6c4bc1445e740a0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9681fcc68043cc4ccce7935647bc6fe2 = $(`<div id="html_9681fcc68043cc4ccce7935647bc6fe2" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สารภี</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 16.87</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 6.11</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -10.75                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_bcf709bf9a2bcaccf6c4bc1445e740a0.setContent(html_9681fcc68043cc4ccce7935647bc6fe2);
+            
+        
+
+        circle_marker_80b7c9f64e9973c339b615159a1084e6.bindPopup(popup_bcf709bf9a2bcaccf6c4bc1445e740a0)
+        ;
+
+        
+    
+    
+            circle_marker_80b7c9f64e9973c339b615159a1084e6.bindTooltip(
+                `<div>
+                     สารภี: 6.11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2e9c2be508da7462fa6617658924d41 = L.circleMarker(
+                [19.65, 98.6167],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_db644eaa11c24d04ad80154deb28f495 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a2f2c86935b1fa2cdaa6535face95382 = $(`<div id="html_a2f2c86935b1fa2cdaa6535face95382" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เวียงแหง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 18.24</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 15.38</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -2.86                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_db644eaa11c24d04ad80154deb28f495.setContent(html_a2f2c86935b1fa2cdaa6535face95382);
+            
+        
+
+        circle_marker_f2e9c2be508da7462fa6617658924d41.bindPopup(popup_db644eaa11c24d04ad80154deb28f495)
+        ;
+
+        
+    
+    
+            circle_marker_f2e9c2be508da7462fa6617658924d41.bindTooltip(
+                `<div>
+                     เวียงแหง: 15.38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69d3d16fb27443c63a5ff76d9dcc9e12 = L.circleMarker(
+                [19.7333, 99.1833],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_280b1e08614558d85609061a1273ceb0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_81907cd01ff5f548fd09ba02abce7731 = $(`<div id="html_81907cd01ff5f548fd09ba02abce7731" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ไชยปราการ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 40.94</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 21.94</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -19.01                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_280b1e08614558d85609061a1273ceb0.setContent(html_81907cd01ff5f548fd09ba02abce7731);
+            
+        
+
+        circle_marker_69d3d16fb27443c63a5ff76d9dcc9e12.bindPopup(popup_280b1e08614558d85609061a1273ceb0)
+        ;
+
+        
+    
+    
+            circle_marker_69d3d16fb27443c63a5ff76d9dcc9e12.bindTooltip(
+                `<div>
+                     ไชยปราการ: 21.94
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7c3c81de9fbf5c41c9e578b88d272e57 = L.circleMarker(
+                [18.6667, 98.6667],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_702d569e6b4d5db2502b0c8b99629f32 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b017029579fa4460239cbbb2ac63705 = $(`<div id="html_1b017029579fa4460239cbbb2ac63705" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่วาง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 31.21</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 26.25</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -4.96                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_702d569e6b4d5db2502b0c8b99629f32.setContent(html_1b017029579fa4460239cbbb2ac63705);
+            
+        
+
+        circle_marker_7c3c81de9fbf5c41c9e578b88d272e57.bindPopup(popup_702d569e6b4d5db2502b0c8b99629f32)
+        ;
+
+        
+    
+    
+            circle_marker_7c3c81de9fbf5c41c9e578b88d272e57.bindTooltip(
+                `<div>
+                     แม่วาง: 26.25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_264e729452b851a46c24481e7e7d2af1 = L.circleMarker(
+                [18.5833, 99.2833],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_a8ace933fc1c4a8225f105d32c5bb993 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cb364ea6bdc2d99f9b876f314d2e4668 = $(`<div id="html_cb364ea6bdc2d99f9b876f314d2e4668" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่ออน</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 37.23</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 7.17</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -30.06                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_a8ace933fc1c4a8225f105d32c5bb993.setContent(html_cb364ea6bdc2d99f9b876f314d2e4668);
+            
+        
+
+        circle_marker_264e729452b851a46c24481e7e7d2af1.bindPopup(popup_a8ace933fc1c4a8225f105d32c5bb993)
+        ;
+
+        
+    
+    
+            circle_marker_264e729452b851a46c24481e7e7d2af1.bindTooltip(
+                `<div>
+                     แม่ออน: 7.17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72578c46e072526bb8690cf790d32a9a = L.circleMarker(
+                [18.7333, 98.9],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_4075e2a708706f75f7953b5c319e0b07 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_517e22830669f91764d893beb585e91c = $(`<div id="html_517e22830669f91764d893beb585e91c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ดอยหล่อ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 31.70</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 18.17</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -13.53                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_4075e2a708706f75f7953b5c319e0b07.setContent(html_517e22830669f91764d893beb585e91c);
+            
+        
+
+        circle_marker_72578c46e072526bb8690cf790d32a9a.bindPopup(popup_4075e2a708706f75f7953b5c319e0b07)
+        ;
+
+        
+    
+    
+            circle_marker_72578c46e072526bb8690cf790d32a9a.bindTooltip(
+                `<div>
+                     ดอยหล่อ: 18.17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f1a2a285ef1cc147db93e8015c2c9dc = L.circleMarker(
+                [19.1333, 98.9667],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_17303caeedd83a330b94a7ac9150398e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9d0129b2db8cc27b17fa97093b9ca2eb = $(`<div id="html_9d0129b2db8cc27b17fa97093b9ca2eb" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">กัลยาณิวัฒนา</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> เชียงใหม่</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 53.88</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 28.36</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -25.52                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_17303caeedd83a330b94a7ac9150398e.setContent(html_9d0129b2db8cc27b17fa97093b9ca2eb);
+            
+        
+
+        circle_marker_6f1a2a285ef1cc147db93e8015c2c9dc.bindPopup(popup_17303caeedd83a330b94a7ac9150398e)
+        ;
+
+        
+    
+    
+            circle_marker_6f1a2a285ef1cc147db93e8015c2c9dc.bindTooltip(
+                `<div>
+                     กัลยาณิวัฒนา: 28.36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f4b4cafadab32ab0d245177c0bce6a3 = L.circleMarker(
+                [18.5744, 99.0083],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_3dceabc4f54adbb5163f3d7bfa47951f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d411763320cd51c1ebab832e9c99f25a = $(`<div id="html_d411763320cd51c1ebab832e9c99f25a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เมืองลำพูน</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 48.39</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 40.43</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -7.95                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_3dceabc4f54adbb5163f3d7bfa47951f.setContent(html_d411763320cd51c1ebab832e9c99f25a);
+            
+        
+
+        circle_marker_6f4b4cafadab32ab0d245177c0bce6a3.bindPopup(popup_3dceabc4f54adbb5163f3d7bfa47951f)
+        ;
+
+        
+    
+    
+            circle_marker_6f4b4cafadab32ab0d245177c0bce6a3.bindTooltip(
+                `<div>
+                     เมืองลำพูน: 40.43
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dc7c8468a31b0463f3a7c5962957b866 = L.circleMarker(
+                [18.35, 99.05],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_b04297ca4053a98c05ed5d09f85fc5f5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3ae9a2c8c8c9b639d3a9a6d3231e89fa = $(`<div id="html_3ae9a2c8c8c9b639d3a9a6d3231e89fa" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่ทา</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 32.90</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 40.97</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +8.07                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_b04297ca4053a98c05ed5d09f85fc5f5.setContent(html_3ae9a2c8c8c9b639d3a9a6d3231e89fa);
+            
+        
+
+        circle_marker_dc7c8468a31b0463f3a7c5962957b866.bindPopup(popup_b04297ca4053a98c05ed5d09f85fc5f5)
+        ;
+
+        
+    
+    
+            circle_marker_dc7c8468a31b0463f3a7c5962957b866.bindTooltip(
+                `<div>
+                     แม่ทา: 40.97
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_decd366de81d5e6d9f7f06a92f72bf93 = L.circleMarker(
+                [18.3167, 98.7833],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_64f9d7eddd01692267b13ac4ca8a83be = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_22e62b08e92dd235006ec05c1f8e9fa0 = $(`<div id="html_22e62b08e92dd235006ec05c1f8e9fa0" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">บ้านโฮ่ง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 58.71</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 44.21</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -14.50                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_64f9d7eddd01692267b13ac4ca8a83be.setContent(html_22e62b08e92dd235006ec05c1f8e9fa0);
+            
+        
+
+        circle_marker_decd366de81d5e6d9f7f06a92f72bf93.bindPopup(popup_64f9d7eddd01692267b13ac4ca8a83be)
+        ;
+
+        
+    
+    
+            circle_marker_decd366de81d5e6d9f7f06a92f72bf93.bindTooltip(
+                `<div>
+                     บ้านโฮ่ง: 44.21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5e1362ad97b009a137de895e83e3b85 = L.circleMarker(
+                [17.6667, 98.8833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_5343c24895cab3073c061e6f74060641 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d7dfb0ea368cf714fb406a9dae5ea182 = $(`<div id="html_d7dfb0ea368cf714fb406a9dae5ea182" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ลี้</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 49.61</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 38.66</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -10.95                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_5343c24895cab3073c061e6f74060641.setContent(html_d7dfb0ea368cf714fb406a9dae5ea182);
+            
+        
+
+        circle_marker_f5e1362ad97b009a137de895e83e3b85.bindPopup(popup_5343c24895cab3073c061e6f74060641)
+        ;
+
+        
+    
+    
+            circle_marker_f5e1362ad97b009a137de895e83e3b85.bindTooltip(
+                `<div>
+                     ลี้: 38.66
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aec06d251274a428d8d3fe4e7aadb43d = L.circleMarker(
+                [17.9, 99.0833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_d0a87c562eee6554dde840d857e97368 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_939990d3945624ac4c9d5faee7643d26 = $(`<div id="html_939990d3945624ac4c9d5faee7643d26" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ทุ่งหัวช้าง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 34.04</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 35.78</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +1.74                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_d0a87c562eee6554dde840d857e97368.setContent(html_939990d3945624ac4c9d5faee7643d26);
+            
+        
+
+        circle_marker_aec06d251274a428d8d3fe4e7aadb43d.bindPopup(popup_d0a87c562eee6554dde840d857e97368)
+        ;
+
+        
+    
+    
+            circle_marker_aec06d251274a428d8d3fe4e7aadb43d.bindTooltip(
+                `<div>
+                     ทุ่งหัวช้าง: 35.78
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_085bb27258f02e91b4509ad09756bee0 = L.circleMarker(
+                [18.4167, 98.8333],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_250dc22e6d8c7005de2025b3f1b3d42d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_5f73ecc8811e892fae47a69b9dcf547e = $(`<div id="html_5f73ecc8811e892fae47a69b9dcf547e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ป่าซาง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 37.95</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 30.18</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -7.77                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_250dc22e6d8c7005de2025b3f1b3d42d.setContent(html_5f73ecc8811e892fae47a69b9dcf547e);
+            
+        
+
+        circle_marker_085bb27258f02e91b4509ad09756bee0.bindPopup(popup_250dc22e6d8c7005de2025b3f1b3d42d)
+        ;
+
+        
+    
+    
+            circle_marker_085bb27258f02e91b4509ad09756bee0.bindTooltip(
+                `<div>
+                     ป่าซาง: 30.18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_39853c746dc7f9a988ea3f49714e9af5 = L.circleMarker(
+                [18.65, 99.15],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_76cc7b8ec176eea70cbb2cfbc1351150 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_dbd8c0e17909a499b9b44250d81d8a6b = $(`<div id="html_dbd8c0e17909a499b9b44250d81d8a6b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">บ้านธิ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 42.92</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 43.59</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +0.67                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_76cc7b8ec176eea70cbb2cfbc1351150.setContent(html_dbd8c0e17909a499b9b44250d81d8a6b);
+            
+        
+
+        circle_marker_39853c746dc7f9a988ea3f49714e9af5.bindPopup(popup_76cc7b8ec176eea70cbb2cfbc1351150)
+        ;
+
+        
+    
+    
+            circle_marker_39853c746dc7f9a988ea3f49714e9af5.bindTooltip(
+                `<div>
+                     บ้านธิ: 43.59
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_463300d835d515d4255259d767af4d42 = L.circleMarker(
+                [18.55, 98.9667],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_1995339e031694ed6d6eb7284a9df793 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_02eaed8cd292838335654b4ee632b502 = $(`<div id="html_02eaed8cd292838335654b4ee632b502" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เวียงหนองล่อง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำพูน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 47.04</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 35.36</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -11.68                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_1995339e031694ed6d6eb7284a9df793.setContent(html_02eaed8cd292838335654b4ee632b502);
+            
+        
+
+        circle_marker_463300d835d515d4255259d767af4d42.bindPopup(popup_1995339e031694ed6d6eb7284a9df793)
+        ;
+
+        
+    
+    
+            circle_marker_463300d835d515d4255259d767af4d42.bindTooltip(
+                `<div>
+                     เวียงหนองล่อง: 35.36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a4cbc2eb596b25b7afcfc8ce1e98c51f = L.circleMarker(
+                [18.4667, 99.55],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_8009f50cbca805084c98f0a5eadb9646 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2cfbaf211f44435e586e024d5636a23b = $(`<div id="html_2cfbaf211f44435e586e024d5636a23b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เมืองลำปาง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 40.88</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 31.56</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -9.31                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_8009f50cbca805084c98f0a5eadb9646.setContent(html_2cfbaf211f44435e586e024d5636a23b);
+            
+        
+
+        circle_marker_a4cbc2eb596b25b7afcfc8ce1e98c51f.bindPopup(popup_8009f50cbca805084c98f0a5eadb9646)
+        ;
+
+        
+    
+    
+            circle_marker_a4cbc2eb596b25b7afcfc8ce1e98c51f.bindTooltip(
+                `<div>
+                     เมืองลำปาง: 31.56
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_57cf3faf741152ee8c64e28c0f7d5954 = L.circleMarker(
+                [18.4167, 99.85],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_e1ca3d51308cde0536735d9ed15516a6 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_394532104e0a6a2dbfd7a50a353bbe9e = $(`<div id="html_394532104e0a6a2dbfd7a50a353bbe9e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่เมาะ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 35.39</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 27.56</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -7.82                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_e1ca3d51308cde0536735d9ed15516a6.setContent(html_394532104e0a6a2dbfd7a50a353bbe9e);
+            
+        
+
+        circle_marker_57cf3faf741152ee8c64e28c0f7d5954.bindPopup(popup_e1ca3d51308cde0536735d9ed15516a6)
+        ;
+
+        
+    
+    
+            circle_marker_57cf3faf741152ee8c64e28c0f7d5954.bindTooltip(
+                `<div>
+                     แม่เมาะ: 27.56
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6a7a2e50366e957cbc903165bd61e0c7 = L.circleMarker(
+                [18.2, 99.3333],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_58aa81bbc73588f144d305e07fd01e96 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d6443540cb0937fa7f6a31490b988ef7 = $(`<div id="html_d6443540cb0937fa7f6a31490b988ef7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เกาะคา</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 45.60</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 36.04</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -9.56                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_58aa81bbc73588f144d305e07fd01e96.setContent(html_d6443540cb0937fa7f6a31490b988ef7);
+            
+        
+
+        circle_marker_6a7a2e50366e957cbc903165bd61e0c7.bindPopup(popup_58aa81bbc73588f144d305e07fd01e96)
+        ;
+
+        
+    
+    
+            circle_marker_6a7a2e50366e957cbc903165bd61e0c7.bindTooltip(
+                `<div>
+                     เกาะคา: 36.04
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b34a0ca48c20f6cf73d8590bbc4b36d8 = L.circleMarker(
+                [18.0833, 99.1833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_a7b9843a83229d45b5d0c0c506df33a3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_097eccae20bc0f3842bd196966db0801 = $(`<div id="html_097eccae20bc0f3842bd196966db0801" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เสริมงาม</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 50.94</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 39.38</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -11.56                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_a7b9843a83229d45b5d0c0c506df33a3.setContent(html_097eccae20bc0f3842bd196966db0801);
+            
+        
+
+        circle_marker_b34a0ca48c20f6cf73d8590bbc4b36d8.bindPopup(popup_a7b9843a83229d45b5d0c0c506df33a3)
+        ;
+
+        
+    
+    
+            circle_marker_b34a0ca48c20f6cf73d8590bbc4b36d8.bindTooltip(
+                `<div>
+                     เสริมงาม: 39.38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_45dfe13f2b01797babd7c1ac0d797dd4 = L.circleMarker(
+                [18.7333, 99.95],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_ad67bea09b7fce5b54c3e076e3940035 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9d931ae581be991911e64cc2b530fc5f = $(`<div id="html_9d931ae581be991911e64cc2b530fc5f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">งาว</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 40.74</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 30.68</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -10.06                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_ad67bea09b7fce5b54c3e076e3940035.setContent(html_9d931ae581be991911e64cc2b530fc5f);
+            
+        
+
+        circle_marker_45dfe13f2b01797babd7c1ac0d797dd4.bindPopup(popup_ad67bea09b7fce5b54c3e076e3940035)
+        ;
+
+        
+    
+    
+            circle_marker_45dfe13f2b01797babd7c1ac0d797dd4.bindTooltip(
+                `<div>
+                     งาว: 30.68
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_047a40f3effc2c31ab85878732951da2 = L.circleMarker(
+                [18.8667, 99.6667],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_6116ba6db35297f1a0bd21d52d774c2d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_32f175ca4f1ac6b6e47dfae6f350b7c5 = $(`<div id="html_32f175ca4f1ac6b6e47dfae6f350b7c5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แจ้ห่ม</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 46.18</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 45.98</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -0.20                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_6116ba6db35297f1a0bd21d52d774c2d.setContent(html_32f175ca4f1ac6b6e47dfae6f350b7c5);
+            
+        
+
+        circle_marker_047a40f3effc2c31ab85878732951da2.bindPopup(popup_6116ba6db35297f1a0bd21d52d774c2d)
+        ;
+
+        
+    
+    
+            circle_marker_047a40f3effc2c31ab85878732951da2.bindTooltip(
+                `<div>
+                     แจ้ห่ม: 45.98
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6b5a1b3e7e2c48770f6f0dd31f00f9a5 = L.circleMarker(
+                [19.0333, 99.65],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_908d31779cbdafd7aa9035bf016bfba2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6a2c19f1ab27bd2e35611c9070830f27 = $(`<div id="html_6a2c19f1ab27bd2e35611c9070830f27" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">วังเหนือ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 43.46</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 36.12</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -7.35                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_908d31779cbdafd7aa9035bf016bfba2.setContent(html_6a2c19f1ab27bd2e35611c9070830f27);
+            
+        
+
+        circle_marker_6b5a1b3e7e2c48770f6f0dd31f00f9a5.bindPopup(popup_908d31779cbdafd7aa9035bf016bfba2)
+        ;
+
+        
+    
+    
+            circle_marker_6b5a1b3e7e2c48770f6f0dd31f00f9a5.bindTooltip(
+                `<div>
+                     วังเหนือ: 36.12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_839535b3683b72a6625d73101e63cb5e = L.circleMarker(
+                [17.6167, 99.25],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_f296a7692f01087593f446b20a3195f0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f6ba44021ae3ec135b2887ca1f428ebb = $(`<div id="html_f6ba44021ae3ec135b2887ca1f428ebb" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เถิน</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 35.20</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 25.41</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -9.79                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_f296a7692f01087593f446b20a3195f0.setContent(html_f6ba44021ae3ec135b2887ca1f428ebb);
+            
+        
+
+        circle_marker_839535b3683b72a6625d73101e63cb5e.bindPopup(popup_f296a7692f01087593f446b20a3195f0)
+        ;
+
+        
+    
+    
+            circle_marker_839535b3683b72a6625d73101e63cb5e.bindTooltip(
+                `<div>
+                     เถิน: 25.41
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b34119ed76a9b066531606d0c4cbdb4d = L.circleMarker(
+                [17.5333, 99.05],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_4e29c84a553ae40a0d5eb9406d4c0011 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9bed8edf3f232565c0bcffeb86761a87 = $(`<div id="html_9bed8edf3f232565c0bcffeb86761a87" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่พริก</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 51.49</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 41.75</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -9.73                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_4e29c84a553ae40a0d5eb9406d4c0011.setContent(html_9bed8edf3f232565c0bcffeb86761a87);
+            
+        
+
+        circle_marker_b34119ed76a9b066531606d0c4cbdb4d.bindPopup(popup_4e29c84a553ae40a0d5eb9406d4c0011)
+        ;
+
+        
+    
+    
+            circle_marker_b34119ed76a9b066531606d0c4cbdb4d.bindTooltip(
+                `<div>
+                     แม่พริก: 41.75
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac3912f5f40123a03e64450286bd180e = L.circleMarker(
+                [18.1333, 99.6],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_c667f1325ad0e56e166f6ccb342a70de = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9bf1549a14780f8778d5deee4294bf9b = $(`<div id="html_9bf1549a14780f8778d5deee4294bf9b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่ทะ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 58.92</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 31.73</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -27.19                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_c667f1325ad0e56e166f6ccb342a70de.setContent(html_9bf1549a14780f8778d5deee4294bf9b);
+            
+        
+
+        circle_marker_ac3912f5f40123a03e64450286bd180e.bindPopup(popup_c667f1325ad0e56e166f6ccb342a70de)
+        ;
+
+        
+    
+    
+            circle_marker_ac3912f5f40123a03e64450286bd180e.bindTooltip(
+                `<div>
+                     แม่ทะ: 31.73
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1d8e12349abf54f0026efaeb3949add = L.circleMarker(
+                [17.9, 99.35],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_f059f92cd9c71669f2cc31f6997340b4 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cbe6d2fac0c0e6d77ee0a6ca46dddea4 = $(`<div id="html_cbe6d2fac0c0e6d77ee0a6ca46dddea4" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สบปราบ</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 34.60</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 39.68</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +5.08                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_f059f92cd9c71669f2cc31f6997340b4.setContent(html_cbe6d2fac0c0e6d77ee0a6ca46dddea4);
+            
+        
+
+        circle_marker_a1d8e12349abf54f0026efaeb3949add.bindPopup(popup_f059f92cd9c71669f2cc31f6997340b4)
+        ;
+
+        
+    
+    
+            circle_marker_a1d8e12349abf54f0026efaeb3949add.bindTooltip(
+                `<div>
+                     สบปราบ: 39.68
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f2dc7c356ddd9f03c25bff621fa52f7 = L.circleMarker(
+                [18.3167, 99.3],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_982271e11b6a608057babbee0ac134b0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6790f2a2d5081597d972d0dbe82ef22f = $(`<div id="html_6790f2a2d5081597d972d0dbe82ef22f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ห้างฉัตร</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 43.10</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 19.33</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -23.76                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_982271e11b6a608057babbee0ac134b0.setContent(html_6790f2a2d5081597d972d0dbe82ef22f);
+            
+        
+
+        circle_marker_0f2dc7c356ddd9f03c25bff621fa52f7.bindPopup(popup_982271e11b6a608057babbee0ac134b0)
+        ;
+
+        
+    
+    
+            circle_marker_0f2dc7c356ddd9f03c25bff621fa52f7.bindTooltip(
+                `<div>
+                     ห้างฉัตร: 19.33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b450ef15678674b250ac2cb4984c3694 = L.circleMarker(
+                [18.6667, 99.4333],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_e1c951357e0598c05d2298f195ed7206 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f380a6e6d594d94578caa6dfb3b79538 = $(`<div id="html_f380a6e6d594d94578caa6dfb3b79538" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เมืองปาน</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> ลำปาง</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 27.93</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 26.99</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -0.94                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_e1c951357e0598c05d2298f195ed7206.setContent(html_f380a6e6d594d94578caa6dfb3b79538);
+            
+        
+
+        circle_marker_b450ef15678674b250ac2cb4984c3694.bindPopup(popup_e1c951357e0598c05d2298f195ed7206)
+        ;
+
+        
+    
+    
+            circle_marker_b450ef15678674b250ac2cb4984c3694.bindTooltip(
+                `<div>
+                     เมืองปาน: 26.99
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53bf6b8140da8121060b786da74cafcf = L.circleMarker(
+                [19.45, 98.0333],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_9aa89252caac492c0a5af306330a6899 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e75ab777d4107eaac3840e591f315d9a = $(`<div id="html_e75ab777d4107eaac3840e591f315d9a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">เมืองแม่ฮ่องสอน</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 39.89</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 36.66</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -3.23                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_9aa89252caac492c0a5af306330a6899.setContent(html_e75ab777d4107eaac3840e591f315d9a);
+            
+        
+
+        circle_marker_53bf6b8140da8121060b786da74cafcf.bindPopup(popup_9aa89252caac492c0a5af306330a6899)
+        ;
+
+        
+    
+    
+            circle_marker_53bf6b8140da8121060b786da74cafcf.bindTooltip(
+                `<div>
+                     เมืองแม่ฮ่องสอน: 36.66
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9043303c4d08853de30f2a8c419504a3 = L.circleMarker(
+                [18.75, 97.95],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_abdf67f0c4fb9da001f9b6624a5a1ab4 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1c3627ad7e6b1b1d3943d63472a55bc3 = $(`<div id="html_1c3627ad7e6b1b1d3943d63472a55bc3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ขุนยวม</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 42.96</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 48.12</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +5.16                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_abdf67f0c4fb9da001f9b6624a5a1ab4.setContent(html_1c3627ad7e6b1b1d3943d63472a55bc3);
+            
+        
+
+        circle_marker_9043303c4d08853de30f2a8c419504a3.bindPopup(popup_abdf67f0c4fb9da001f9b6624a5a1ab4)
+        ;
+
+        
+    
+    
+            circle_marker_9043303c4d08853de30f2a8c419504a3.bindTooltip(
+                `<div>
+                     ขุนยวม: 48.12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_381800bf63ea6d647a3d07560c830676 = L.circleMarker(
+                [19.3167, 98.3667],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_dd3998f726c962dcb1e0e361b1f3c4db = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f2e1cc2838d093931730049a5650cc9f = $(`<div id="html_f2e1cc2838d093931730049a5650cc9f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ปาย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 48.97</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 42.17</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -6.80                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_dd3998f726c962dcb1e0e361b1f3c4db.setContent(html_f2e1cc2838d093931730049a5650cc9f);
+            
+        
+
+        circle_marker_381800bf63ea6d647a3d07560c830676.bindPopup(popup_dd3998f726c962dcb1e0e361b1f3c4db)
+        ;
+
+        
+    
+    
+            circle_marker_381800bf63ea6d647a3d07560c830676.bindTooltip(
+                `<div>
+                     ปาย: 42.17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5b5547e339f8dc8da4696a9c952444a = L.circleMarker(
+                [18.25, 97.8833],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_8cb85079d0d8bd2ebb7db98fc4a59e98 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2c0ac7ac6f6d547dd176f5606db70291 = $(`<div id="html_2c0ac7ac6f6d547dd176f5606db70291" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่สะเรียง</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 23.72</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 26.56</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +2.84                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_8cb85079d0d8bd2ebb7db98fc4a59e98.setContent(html_2c0ac7ac6f6d547dd176f5606db70291);
+            
+        
+
+        circle_marker_e5b5547e339f8dc8da4696a9c952444a.bindPopup(popup_8cb85079d0d8bd2ebb7db98fc4a59e98)
+        ;
+
+        
+    
+    
+            circle_marker_e5b5547e339f8dc8da4696a9c952444a.bindTooltip(
+                `<div>
+                     แม่สะเรียง: 26.56
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eefb5968754c645f9b4592e6fe8dc141 = L.circleMarker(
+                [18.5833, 98.0],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_856f3009a8e63afd1a3301e9bda14526 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f39d79de278c115f5fe34f03888fc908 = $(`<div id="html_f39d79de278c115f5fe34f03888fc908" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">แม่ลาน้อย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 28.13</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 14.52</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -13.61                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_856f3009a8e63afd1a3301e9bda14526.setContent(html_f39d79de278c115f5fe34f03888fc908);
+            
+        
+
+        circle_marker_eefb5968754c645f9b4592e6fe8dc141.bindPopup(popup_856f3009a8e63afd1a3301e9bda14526)
+        ;
+
+        
+    
+    
+            circle_marker_eefb5968754c645f9b4592e6fe8dc141.bindTooltip(
+                `<div>
+                     แม่ลาน้อย: 14.52
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_014a837c0c082e08727276cb96bd6666 = L.circleMarker(
+                [17.95, 97.9167],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#27ae60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_07f292334835437659dee03b8712c96b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3faa9d99e53d8a7a3e729775ad659bd7 = $(`<div id="html_3faa9d99e53d8a7a3e729775ad659bd7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">สบเมย</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 15.88</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 20.89</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #27ae60; font-weight: bold; font-size: 15px;">                         +5.01                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_07f292334835437659dee03b8712c96b.setContent(html_3faa9d99e53d8a7a3e729775ad659bd7);
+            
+        
+
+        circle_marker_014a837c0c082e08727276cb96bd6666.bindPopup(popup_07f292334835437659dee03b8712c96b)
+        ;
+
+        
+    
+    
+            circle_marker_014a837c0c082e08727276cb96bd6666.bindTooltip(
+                `<div>
+                     สบเมย: 20.89
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ff9b461e69d8a87657dc5d4923bc5de = L.circleMarker(
+                [19.65, 98.2],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_ba5eb7f3cc92bf1c4f5414de9d4594f6);
+        
+    
+        var popup_ee9b9ff460c1933f77b2abc0354c0871 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1de9bfa11858a78c202f00e0e786b17d = $(`<div id="html_1de9bfa11858a78c202f00e0e786b17d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-width: 280px; padding: 10px;">             <div style="display: flex; align-items: center; margin-bottom: 12px; border-bottom: 2px solid #3498db; padding-bottom: 8px;">                 <span style="font-size: 20px; margin-right: 8px;">📍</span>                 <h3 style="margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold;">ปางมะผ้า</h3>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🏛️</span>                 <span style="font-size: 14px; color: #555;"><b>จังหวัด:</b> แม่ฮ่องสอน</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📊</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2567:</b> 71.39</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">📈</span>                 <span style="font-size: 14px; color: #555;"><b>ดัชนี 2568:</b> 46.59</span>             </div>                          <div style="margin: 8px 0; display: flex; align-items: center; background-color: #f8f9fa; padding: 8px; border-radius: 5px;">                 <span style="font-size: 16px; margin-right: 10px; width: 24px;">🔄</span>                 <span style="font-size: 14px;"><b>เปลี่ยนแปลง:</b>                      <span style="color: #e74c3c; font-weight: bold; font-size: 15px;">                         -24.80                     </span>                 </span>             </div>         </div>         </div>`)[0];
+                popup_ee9b9ff460c1933f77b2abc0354c0871.setContent(html_1de9bfa11858a78c202f00e0e786b17d);
+            
+        
+
+        circle_marker_1ff9b461e69d8a87657dc5d4923bc5de.bindPopup(popup_ee9b9ff460c1933f77b2abc0354c0871)
+        ;
+
+        
+    
+    
+            circle_marker_1ff9b461e69d8a87657dc5d4923bc5de.bindTooltip(
+                `<div>
+                     ปางมะผ้า: 46.59
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
